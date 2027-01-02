@@ -121,6 +121,7 @@ Tracking my progress on LeetCode and GeeksforGeeks!
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1695-maximum-erasure-value](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1695-maximum-erasure-value) |
+| [1796-second-largest-digit-in-a-string](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1796-second-largest-digit-in-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/2094-finding-3-digit-even-numbers) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
@@ -293,6 +294,7 @@ Tracking my progress on LeetCode and GeeksforGeeks!
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1796-second-largest-digit-in-a-string) |
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/maheshsingh-74/DSA-180-Days/tree/master/2124-check-if-all-as-appears-before-all-bs) |
